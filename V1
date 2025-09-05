@@ -1,0 +1,27 @@
+-- ⛏ DenoScripts Menu with Loading Screen + 6 Equal Buttons + Smooth Hover (20s Loading)
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local player = Players.LocalPlayer
+local screenGui = Instance.new("ScreenGui", player:WaitForChild("PlayerGui"))
+screenGui.IgnoreGuiInset = true
+screenGui.ResetOnSpawn = false
+
+-- 🟣 Mini Loading Box (Purple background)
+local loadingFrame = Instance.new("Frame", screenGui)
+loadingFrame.Size = UDim2.new(0,400,0,150)
+loadingFrame.Position = UDim2.new(0.5,-200,0.5,-75)
+loadingFrame.BackgroundColor3 = Color3.fromRGB(128,0,128)
+loadingFrame.BorderSizePixel = 0
+Instance.new("UICorner", loadingFrame).CornerRadius = UDim.new(0,20)
+
+local loadingText = Instance.new("TextLabel", loadingFrame)
+loadingText.Size = UDim2.new(1,0,0,40)
+loadingText.Position = UDim2.new(0,0,0,20)
+loadingText.BackgroundTransparency = 1
+loadingText.Text = "Loading DenoScripts..."
+loadingText.TextColor3 = Color3.fromRGB(255,255,255)
+loadingText.TextScaled = true
+loadingText.Font = Enum.Font.GothamBold
+
+local extraText = Instance.new("TextLabel", loadingFrame)
+extra
